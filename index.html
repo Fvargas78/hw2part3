@@ -1,93 +1,170 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JavaScript number classification exercise">
+* {
+    box-sizing: border-box;
+}
 
-    <title>Number Classification | Fabricio Vargas</title>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fa;
+    color: #334155;
+    line-height: 1.7;
+}
 
-    <link rel="stylesheet" href="style2_3.css">
+header {
+    background: linear-gradient(135deg, #14283f, #176b78);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js" defer></script>
-    <script src="hw2part3.js" defer></script>
-</head>
+header h1 {
+    font-size: 42px;
+    margin: 0;
+}
 
-<body>
+header p {
+    font-size: 18px;
+}
 
-    <header>
-        <h1>Number Classification</h1>
-        <p>Fabricio Vargas | CNIT 133 — Part 3</p>
-    </header>
+nav {
+    background-color: #14283f;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 15px;
+}
 
-    <nav>
-        <a href="../portfolio/">My Portfolio</a>
-        <a href="../hw2/">Basic Operations</a>
-        <a href="../hw2part2/">Previous Exercise</a>
-        <a href="../hw3/">Next Project</a>
-    </nav>
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-    <main>
-        <section class="card">
-            <h2>Positive, Negative and Zero</h2>
+nav a:hover {
+    color: #7dd3d8;
+}
 
-            <p>
-                Enter five numbers to determine how many
-                are positive, negative or equal to zero.
-            </p>
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
 
-            <form onsubmit="Submit(); return false;">
+.card {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
 
-                <label for="num1">First Number</label>
-                <input type="number" step="any" id="num1"
-                       placeholder="Enter a number" required>
+h2 {
+    color: #176b78;
+    margin-top: 0;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
 
-                <label for="num2">Second Number</label>
-                <input type="number" step="any" id="num2"
-                       placeholder="Enter a number" required>
+form {
+    max-width: 600px;
+    margin: 25px auto;
+}
 
-                <label for="num3">Third Number</label>
-                <input type="number" step="any" id="num3"
-                       placeholder="Enter a number" required>
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
 
-                <label for="num4">Fourth Number</label>
-                <input type="number" step="any" id="num4"
-                       placeholder="Enter a number" required>
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 17px;
+}
 
-                <label for="num5">Fifth Number</label>
-                <input type="number" step="any" id="num5"
-                       placeholder="Enter a number" required>
+input:focus,
+textarea:focus {
+    outline: 3px solid #7dd3d8;
+    border-color: #176b78;
+}
 
-                <div class="buttons">
-                    <button type="submit">Classify Numbers</button>
-                    <button type="reset">Clear</button>
-                </div>
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
 
-                <label for="result">Classification Results</label>
+button {
+    background-color: #176b78;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
 
-                <textarea id="result" rows="4"
-                          placeholder="Your results will appear here"
-                          readonly></textarea>
+button:hover {
+    background-color: #14283f;
+}
 
-            </form>
-        </section>
+button[type="reset"] {
+    background-color: #475569;
+}
 
-        <section class="card">
-            <h2>Concepts Practiced</h2>
-            <ul>
-                <li>JavaScript variables</li>
-                <li>Conditional statements</li>
-                <li>Comparison operators</li>
-                <li>Input validation</li>
-                <li>DOM manipulation</li>
-            </ul>
-        </section>
-    </main>
+button[type="reset"]:hover {
+    background-color: #14283f;
+}
 
-    <footer>
-        <p>Fabricio Vargas | Web Development Projects</p>
-    </footer>
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #7dd3d8;
+    outline-offset: 4px;
+}
 
-</body>
-</html>
+textarea {
+    background-color: #eaf5f6;
+    border: 2px solid #176b78;
+    color: #14283f;
+    font-family: monospace;
+    line-height: 1.6;
+    resize: vertical;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+footer {
+    background-color: #14283f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
