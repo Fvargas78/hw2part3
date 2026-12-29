@@ -1,67 +1,93 @@
+
 <!DOCTYPE html>
-<html lang='en'>
-    <head>
-    <meta charset="utf-8">
-    <meta name="description" content="Homework 2">
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JavaScript number classification exercise">
+
+    <title>Number Classification | Fabricio Vargas</title>
+
     <link rel="stylesheet" href="style2_3.css">
-    <script src="hw2part3.js" async></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <title>Homework 2</title>
-    
-    </head>
-       <body>
-    <h1>CNIT 133 Homework 2 -  Basic Operations: Part 3</h1>
-<ul class = "parts">
-    <li><a href = "https://fvargas78.github.io/hw2part1/">Part 1</a></li>
-    <li><a href = "https://fvargas78.github.io/hw2part2/">Part 2</a></li>
-    <li><a href = "https://fvargas78.github.io/hw2part3/">Part 3</a></li>
-</ul>
 
-    <ul class="nav">
-        <li><a class="w3-btn" href="https://fvargas78.github.io/hw1/">Home</a></li>
-        <li><a class="w3-btn" href="https://fvargas78.github.io/hw2/">Homework2</a></li>
-        <li><a class="w3-btn" href="https://fvargas78.github.io/hw3/">Homework3</a></li>
-        <li><a class="w3-btn" href="https://fvargas78.github.io/hw4/">Homework4</a></li>
-        <li><a class="w3-btn" href="https://fvargas78.github.io/hw5/">Homework5</a></li>
-        <li><a class="w3-btn" href="https://fvargas78.github.io/hw6/">Homework6</a></li>
-        <li><a class="w3-btn" href="https://fvargas78.github.io/hw7/">Homework7</a></li>
-        <li><a class="w3-btn" href="https://fvargas78.github.io/hw8/">Homework8</a></li>
-    </ul>
-    
-             <h2>Part 3</h2>   
-     <div id="details">
-      <a>The web page inputs 5 numbers and displays the count of the negative numbers, the number of positive numbers, and the number of zeros.</a><br><br>
-        </div>
-                <h3>Enter Five Numbers Below:</h3>
-                
-    <div id="table">
-                    <form>
-                    <label for="num1"> First Number:</label><br>
-                    <input type="text" id="num1" ><br><br>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js" defer></script>
+    <script src="hw2part3.js" defer></script>
+</head>
 
-                    <label for="num2"> Second Number:</label><br>
-                    <input type="text" id="num2" ><br><br>
+<body>
 
-                    <label for="num3"> Third Number:</label><br>
-                    <input type="text" id="num3" ><br><br>
+    <header>
+        <h1>Number Classification</h1>
+        <p>Fabricio Vargas | CNIT 133 — Part 3</p>
+    </header>
 
-                    <label for="num4"> Fourth Number:</label><br>
-                    <input type="text" id="num4" ><br><br>
+    <nav>
+        <a href="../portfolio/">My Portfolio</a>
+        <a href="../hw2/">Basic Operations</a>
+        <a href="../hw2part2/">Previous Exercise</a>
+        <a href="../hw3/">Next Project</a>
+    </nav>
 
-                    <label for="num5"> Fifth Number:</label><br>
-                    <input type="text" id="num5" ><br><br>
+    <main>
+        <section class="card">
+            <h2>Positive, Negative and Zero</h2>
 
-                    <input type="button" value="Submit" onclick="Submit()" /><br><br>
-                    <textarea id="result" rows="3"></textarea>
-                </form>
-            </div>
+            <p>
+                Enter five numbers to determine how many
+                are positive, negative or equal to zero.
+            </p>
 
-        <section>
+            <form onsubmit="Submit(); return false;">
+
+                <label for="num1">First Number</label>
+                <input type="number" step="any" id="num1"
+                       placeholder="Enter a number" required>
+
+                <label for="num2">Second Number</label>
+                <input type="number" step="any" id="num2"
+                       placeholder="Enter a number" required>
+
+                <label for="num3">Third Number</label>
+                <input type="number" step="any" id="num3"
+                       placeholder="Enter a number" required>
+
+                <label for="num4">Fourth Number</label>
+                <input type="number" step="any" id="num4"
+                       placeholder="Enter a number" required>
+
+                <label for="num5">Fifth Number</label>
+                <input type="number" step="any" id="num5"
+                       placeholder="Enter a number" required>
+
+                <div class="buttons">
+                    <button type="submit">Classify Numbers</button>
+                    <button type="reset">Clear</button>
+                </div>
+
+                <label for="result">Classification Results</label>
+
+                <textarea id="result" rows="4"
+                          placeholder="Your results will appear here"
+                          readonly></textarea>
+
+            </form>
         </section>
-        
-        <footer>
-        </footer>
-    </body>
 
+        <section class="card">
+            <h2>Concepts Practiced</h2>
+            <ul>
+                <li>JavaScript variables</li>
+                <li>Conditional statements</li>
+                <li>Comparison operators</li>
+                <li>Input validation</li>
+                <li>DOM manipulation</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Fabricio Vargas | Web Development Projects</p>
+    </footer>
+
+</body>
 </html>
